@@ -36,6 +36,20 @@ javac -d out src/Main.java src/interfaces/*.java src/model/*.java
 java -cp out Main
 ```
 
+## Sample Output
+
+```text
+1. Add a Car [0]
+2. View Cars
+3. Add Showroom [0]
+4. View Showrooms
+5. Add Employee [0]
+6. View Employees
+7. Find car by model.
+0. Exit
+Enter your choice:
+```
+
 ## Java Concepts Practiced
 
 - Packages & imports (`model`, `interfaces`)
